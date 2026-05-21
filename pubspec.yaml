@@ -1,0 +1,55 @@
+name: twenty8two
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.7.0+7
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  percent_indicator: ^4.2.5
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.4
+  audioplayers: ^6.1.0
+  vibration: ^3.1.8
+  flutter_local_notifications: ^17.1.2
+  flutter_background_service: ^5.0.0
+  timezone: ^0.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/alert.wav
+
+  fonts:
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Regular.ttf
+        - asset: assets/fonts/SpaceGrotesk-Bold.ttf
+          weight: 700
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn-Regular.ttf
+        - asset: assets/fonts/Vazirmatn-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1A1C19"
+  adaptive_icon_foreground: "assets/icon.png"
